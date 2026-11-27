@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Model files
+*.pkl
+*.joblib
+
+# Data files
+data/processed/
+# Uncomment if you don't want to push raw datasets
+# data/raw/
+
+# MLflow
+mlruns/
+mlflow.db
+
+# Evidently reports
+monitoring/evidently/*.html
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
